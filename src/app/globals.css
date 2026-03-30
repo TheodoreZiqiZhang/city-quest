@@ -128,3 +128,6 @@
     @apply font-sans;
   }
 }
+@theme {
+  --grid-template-columns-16: repeat(16, minmax(0, 1fr));
+}
